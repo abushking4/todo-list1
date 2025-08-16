@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do list</title>
+    <script defer src="/main.js"></script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body onload="getSavedTasks()">
+    <h1 class="h1 text-center">Avishay's todo list</h1>
+    <hr>
+    <div>
+        <form>
+        <input type="text" placeholder="My new task is:" id="taskBox" required>
+        <br>
+        <button id="addTask" onclick="addNewTask()">add task</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>index</th>
+                    <th>task</th>
+                    <th>status</th>
+                </tr>
+            </thead>
+            <tbody id="tbodyBox">
+
+            </tbody>
+        </table>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
+
+
+
+
